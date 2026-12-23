@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b6c49195e6e2106b33bed230aa35196a59bfe8de9cb88a62d2b0762190aae33f
-size 56
+originals/
+node_modules/
+.DS_Store
+Thumbs.db
+originals/
+originals/
