@@ -1,3 +1,574 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:64a5022e6063c71a0376ee8a4388c178543c055c20d23f57b5a2c4f0d8531184
-size 48714
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarnel Jay Alngog | Web Developer &amp; UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Jarnel Jay Alngog, a Web, Android (Kotlin), Expo / React Native, and Java developer in Davao City.">
+    <meta name="theme-color" content="#0d1017">
+    <meta property="og:title" content="Jarnel Jay Alngog | Web, Mobile &amp; Java Developer">
+    <meta property="og:description" content="Responsive web engineering (HTML, CSS, JS), Android development (Kotlin), Expo / React Native, and Java systems.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23434ec4'/%3E%3Ctext x='50' y='69' font-size='58' text-anchor='middle' fill='%23f7f3ea' font-family='Arial' font-weight='700'%3EJ%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body class="loading">
+
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="loader-icon">
+            <svg viewBox="0 0 64 64" width="56" height="56"><circle class="lr-bg" cx="32" cy="32" r="26"/><circle class="lr-spin" cx="32" cy="32" r="26"/></svg>
+            <span>J</span>
+        </div>
+    </div>
+
+    <div id="progress"></div>
+    <canvas id="fx" aria-hidden="true"></canvas>
+
+    <main id="track">
+        <section class="scene" id="home">
+            <video class="bg-video" id="bgVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+                <source src="media/videos/BG.mp4" type="video/mp4">
+                <source src="BG.mp4" type="video/mp4">
+            </video>
+            <div class="bg-shade" aria-hidden="true"></div>
+            <div class="zoom hero">
+                <div class="hero-text" id="heroIntro">
+                    <p class="eyebrow">00 — Introduction · Davao City · Available for Builds</p>
+                    <h1>Jarnel Jay Alngog</h1>
+                    <p class="role-line"><span>Developer</span><i>/</i><span>UI/UX Designer</span></p>
+                    <p class="lead">I’m Jarnel Jay Alngog, a developer and UI/UX designer focused on building software that feels effortless to use.</p>
+                    <p class="intro-sub">From responsive web interfaces to native mobile apps and structured systems—I turn real-world ideas into clean, dependable digital products.</p>
+                    <div class="actions">
+                        <a href="#work" class="btn primary">Explore projects <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn">Start a project</a>
+                        <a href="media/resume.pdf" class="btn" download><i class="fas fa-download"></i> Download CV</a>
+                    </div>
+                    <div class="socials">
+                        <a href="https://github.com/Jiwannn?tab=repositories" title="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/Jwnzxc" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/jwnzxcd/?igsh=NTc4MTIwNjQ2YQ%3D%3D#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@jiwaaann" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://t.me/Jiwannn10" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+                <div class="stats stats-side">
+                    <div><b>9</b><span>Projects built</span></div>
+                    <div><b>4</b><span>Company visits</span></div>
+                    <div><b>2025</b><span>Freelancing since</span></div>
+                    <div><b>3rd</b><span>Year in college</span></div>
+                </div>
+            </div>
+            <div class="scroll-cue">Scroll</div>
+        </section>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span class="mq-item"><i class="fab fa-html5"></i><b>HTML</b><em>Semantic UI</em></span>
+                    <span class="mq-item"><i class="fab fa-css3-alt"></i><b>CSS</b><em>Layout &amp; Motion</em></span>
+                    <span class="mq-item"><i class="fab fa-js"></i><b>JavaScript</b><em>Interactive DOM</em></span>
+                    <span class="mq-item"><i class="fab fa-android"></i><b>Android Kotlin</b><em>Native Mobile</em></span>
+                    <span class="mq-item"><i class="fas fa-mobile-alt"></i><b>Expo</b><em>Mobile Workflow</em></span>
+                    <span class="mq-item"><i class="fab fa-react"></i><b>React Native</b><em>Cross-Platform</em></span>
+                    <span class="mq-item"><i class="fab fa-java"></i><b>Java</b><em>OOP &amp; Systems</em></span>
+                    <span class="mq-item"><i class="fas fa-drafting-compass"></i><b>UI/UX Design</b><em>User Flows</em></span>
+                    <span class="mq-item"><i class="fas fa-layer-group"></i><b>System Architecture</b><em>Clean State</em></span>
+                    <span class="mq-item"><i class="fas fa-network-wired"></i><b>Networking</b><em>TCP / HTTP</em></span>
+                </div>
+                <div class="marquee-group">
+                    <span class="mq-item"><i class="fab fa-html5"></i><b>HTML</b><em>Semantic UI</em></span>
+                    <span class="mq-item"><i class="fab fa-css3-alt"></i><b>CSS</b><em>Layout &amp; Motion</em></span>
+                    <span class="mq-item"><i class="fab fa-js"></i><b>JavaScript</b><em>Interactive DOM</em></span>
+                    <span class="mq-item"><i class="fab fa-android"></i><b>Android Kotlin</b><em>Native Mobile</em></span>
+                    <span class="mq-item"><i class="fas fa-mobile-alt"></i><b>Expo</b><em>Mobile Workflow</em></span>
+                    <span class="mq-item"><i class="fab fa-react"></i><b>React Native</b><em>Cross-Platform</em></span>
+                    <span class="mq-item"><i class="fab fa-java"></i><b>Java</b><em>OOP &amp; Systems</em></span>
+                    <span class="mq-item"><i class="fas fa-drafting-compass"></i><b>UI/UX Design</b><em>User Flows</em></span>
+                    <span class="mq-item"><i class="fas fa-layer-group"></i><b>System Architecture</b><em>Clean State</em></span>
+                    <span class="mq-item"><i class="fas fa-network-wired"></i><b>Networking</b><em>TCP / HTTP</em></span>
+                </div>
+            </div>
+        </div>
+
+        <section class="scene light" id="work" data-word="Work">
+            <div class="sticker st-tr" data-spd="0.06" style="--rot:4deg;--d:.6s" aria-hidden="true"><i class="fas fa-code"></i> 9 Shipped Builds</div>
+            <div class="zoom wide">
+                <span class="num">01 — Selected Work</span>
+                <h2>Selected Work</h2>
+                <div class="focus" style="--len:145vh"><div class="focus-sticky"><div class="focus-card">
+                <p class="text">Selected web interfaces, responsive sites, and management systems built with clean structure.</p>
+                <p class="text">Every project here was engineered for real users. Hover any card to preview, or click to inspect.</p>
+                </div></div></div>
+                <div class="work-bar">
+                    <div class="work-filter" role="tablist" aria-label="Filter projects by category">
+                        <button type="button" class="wf-btn active" data-wf="all">All Projects <span>9</span></button>
+                        <button type="button" class="wf-btn" data-wf="brand">Client &amp; Brand <span>2</span></button>
+                        <button type="button" class="wf-btn" data-wf="system">Web Systems <span>4</span></button>
+                        <button type="button" class="wf-btn" data-wf="ui">Interactive UI <span>3</span></button>
+                    </div>
+                    <span class="work-hint"><i class="fas fa-play-circle"></i> Hover to preview · Click for live demo</span>
+                </div>
+                <div class="work-layout">
+                    <div class="grid-3" id="workGrid">
+                    <article class="work big featured" data-cat="brand" data-type="video" data-src="media/videos/coffee.mp4" data-title="Coffee Web Design Commission">
+                        <video src="media/videos/coffee.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">01 · Commission</span>
+                        <div class="work-cap"><h4>Coffee Website</h4><p class="note">Commissioned brand site built around warm product storytelling, menu clarity, and mobile-first layout.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>UI/UX</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="brand" data-type="video" data-src="media/videos/swishxrevere.mp4" data-title="SwishxRevere Web Design">
+                        <video src="media/videos/swishxrevere.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">02 · Brand UI</span>
+                        <div class="work-cap"><h4>SwishxRevere</h4><p class="note">Editorial brand showcase pairing bold visual hierarchy with fluid responsive motion.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="system" data-type="video" data-src="media/videos/dakssystem.mp4" data-title="DaksSystem — MLBB Esports Management">
+                        <video src="media/videos/dakssystem.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">03 · Esports System</span>
+                        <div class="work-cap"><h4>DaksSystem Website</h4><p class="note">MLBB esports management website built to organize team rosters, scrim schedules, and tournament operations.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="system" data-type="video" data-src="media/videos/rvc.mp4" data-title="RVC Esports — MLBB Management Website">
+                        <video src="media/videos/rvc.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">04 · Esports System</span>
+                        <div class="work-cap"><h4>RVC Esports Website</h4><p class="note">MLBB esports management platform featuring squad profiles, match tracking, and team coordination.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="system" data-type="video" data-src="media/videos/fittrack.mp4" data-title="FitTrack">
+                        <video src="media/videos/fittrack.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">05 · Web System</span>
+                        <div class="work-cap"><h4>FitTrack Website System</h4><p class="note">Workout and progress-tracking system designed to keep daily logs and fitness targets organized.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="system" data-type="video" data-src="media/videos/stockmaster.mp4" data-title="Stock Master">
+                        <video src="media/videos/stockmaster.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">06 · Web System</span>
+                        <div class="work-cap"><h4>Stock Master Website System</h4><p class="note">Inventory management system built to track stock levels, records, and item updates reliably.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>Java</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="ui" data-type="video" data-src="media/videos/reelvault.mp4" data-title="ReelVault">
+                        <video src="media/videos/reelvault.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">07 · Media UI</span>
+                        <div class="work-cap"><h4>ReelVault Website</h4><p class="note">Curated film collection interface built for fast browsing, clear visual cards, and clean filtering.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>UI/UX</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="ui" data-type="video" data-src="media/videos/timesphere.mp4" data-title="TimeSphere">
+                        <video src="media/videos/timesphere.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">08 · Interactive App</span>
+                        <div class="work-cap"><h4>TimeSphere Website</h4><p class="note">Time and productivity interface combining crisp visual dials with responsive layout precision.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-cat="ui" data-type="video" data-src="media/videos/weatherflow.mp4" data-title="WeatherFlow">
+                        <video src="media/videos/weatherflow.mp4#t=0.5" muted loop playsinline preload="metadata"></video><span class="badge">09 · Weather UI</span>
+                        <div class="work-cap"><h4>WeatherFlow Website</h4><p class="note">Forecast dashboard interface presenting conditions, temperatures, and outlook at a glance.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>UI/UX</span></div></div><i class="fas fa-search-plus"></i>
+                    </article>
+                    </div>
+                    <aside class="gh-side" id="githubPanel">
+                        <div class="gh-top">
+                            <div class="gh-id">
+                                <i class="fab fa-github"></i>
+                                <div>
+                                    <strong>@Jiwannn</strong>
+                                    <span id="ghSummary">GitHub Activity</span>
+                                </div>
+                            </div>
+                            <a class="gh-link" href="https://github.com/Jiwannn?tab=repositories" target="_blank" rel="noopener" aria-label="Open GitHub profile">Profile <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="gh-chart" id="ghChartWrap">
+                            <img src="https://ghchart.rshah.org/8c9bff/Jiwannn" alt="Jiwannn GitHub contribution chart" loading="lazy">
+                        </div>
+                        <div class="gh-block">
+                            <span class="gh-sub">Recent Repos</span>
+                            <div class="gh-list" id="ghRepos">
+                                <div class="gh-empty">Loading…</div>
+                            </div>
+                        </div>
+                        <div class="gh-block">
+                            <span class="gh-sub">Contributions</span>
+                            <div class="gh-list" id="ghActivity">
+                                <div class="gh-empty">Loading…</div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="scene dark" id="about" data-word="Craft">
+            <div class="sticker st-tr" data-spd="-0.05" style="--rot:-5deg;--d:.5s" aria-hidden="true"><i class="fas fa-microchip"></i> Web · Mobile · Java</div>
+            <div class="zoom">
+                <span class="num">02 — Capabilities &amp; Architecture</span>
+                <h2>Engineering &amp; Architecture</h2>
+                <div class="focus" style="--len:150vh"><div class="focus-sticky"><div class="focus-card">
+                <p class="text">Cross-platform engineering across browser, Android, and Java—structured around clean separation of presentation, state, and business logic.</p>
+                <p class="text">Understand the problem first, sketch the user flow, then build it cleanly and reliably.</p>
+                </div></div></div>
+                <div class="grid-3">
+                    <div class="card svc-card">
+                        <div class="svc-preview ui-demo" id="uiDemo">
+                            <div class="mini-ui">
+                                <div class="mini-top"><span></span><span></span><span></span><button type="button" class="mini-toggle" data-demo="uiDemo" aria-label="Toggle wireframe and UI view">UI / Wire</button></div>
+                                <div class="mini-body">
+                                    <div class="mini-nav"><i></i><i></i></div>
+                                    <div class="mini-hero-ui"><b></b><s></s><em></em></div>
+                                    <div class="mini-cards-ui"><i></i><i></i><i></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>Web &amp; UI/UX</h3>
+                        <p>Semantic HTML, modern CSS, and modular JavaScript engineered for responsive clarity and smooth interaction.</p>
+                        <div class="svc-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="svc-foot">
+                            <span class="svc-ex-label">Case: Coffee Site</span>
+                            <button type="button" class="ex-btn" data-type="video" data-src="media/videos/coffee.mp4" data-title="Coffee Web Design Commission"><i class="fas fa-play"></i> Demo</button>
+                        </div>
+                    </div>
+                    <div class="card svc-card">
+                        <div class="svc-preview mob-demo" id="mobDemo">
+                            <div class="mini-mob">
+                                <div class="mini-top"><span></span><span></span><span></span><button type="button" class="mini-toggle" data-demo="mobDemo" aria-label="Toggle Kotlin and Expo mode">Kotlin / Expo</button></div>
+                                <div class="mini-phone">
+                                    <div class="mp-notch"></div>
+                                    <div class="mp-badge"><b class="lbl-a">KOTLIN</b><b class="lbl-b">EXPO</b></div>
+                                    <div class="mp-bar"></div>
+                                    <div class="mp-grid"><i></i><i></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>Mobile Engineering</h3>
+                        <p>Native Android apps in Kotlin alongside cross-platform mobile builds powered by Expo and React Native.</p>
+                        <div class="svc-tags"><span>Android Kotlin</span><span>Expo</span><span>React Native</span></div>
+                        <div class="svc-foot">
+                            <span class="svc-ex-label">UI Case: FitTrack</span>
+                            <button type="button" class="ex-btn" data-type="video" data-src="media/videos/fittrack.mp4" data-title="FitTrack — Mobile &amp; Web UI"><i class="fas fa-play"></i> Demo</button>
+                        </div>
+                    </div>
+                    <div class="card svc-card">
+                        <div class="svc-preview sys-demo">
+                            <div class="mini-sys">
+                                <div class="mini-sys-bar"><span>Java &amp; Systems</span><b class="ok-dot">OOP</b></div>
+                                <div class="mini-sys-row"><code>StockMaster</code><span>Inventory · CRUD</span></div>
+                                <div class="mini-sys-row"><code>DataModel</code><span>Validation · IO</span></div>
+                                <div class="mini-sys-row"><code>NetLayer</code><span>TCP / HTTP Core</span></div>
+                            </div>
+                        </div>
+                        <h3>Java &amp; Systems</h3>
+                        <p>Object-oriented Java applications and record systems designed for predictable state, data integrity, and maintainability.</p>
+                        <div class="svc-tags"><span>Java</span><span>OOP</span><span>Networking</span></div>
+                        <div class="svc-foot">
+                            <span class="svc-ex-label">Case: Stock Master</span>
+                            <button type="button" class="ex-btn" data-type="video" data-src="media/videos/stockmaster.mp4" data-title="Stock Master — Web System"><i class="fas fa-play"></i> Demo</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card stage-card stack-matrix">
+                    <div class="stage-bar">
+                        <span class="stage-kicker">SYS.ARCH // STACK MATRIX</span>
+                        <span class="stage-live"><i></i> Layered Architecture</span>
+                    </div>
+                    <div class="arch-flow" aria-hidden="true">
+                        <span><i>01</i> Presentation UI</span>
+                        <em>→</em>
+                        <span><i>02</i> State &amp; Interaction</span>
+                        <em>→</em>
+                        <span><i>03</i> Native / Expo Runtime</span>
+                        <em>→</em>
+                        <span><i>04</i> Java &amp; Network Core</span>
+                    </div>
+                    <div class="stage-pillars stack-grid">
+                        <div class="pillar">
+                            <i class="fas fa-laptop-code"></i>
+                            <div><strong>Web Front-End</strong><small>HTML · CSS · JavaScript · UI/UX</small></div>
+                            <span>WEB</span>
+                        </div>
+                        <div class="pillar">
+                            <i class="fab fa-android"></i>
+                            <div><strong>Android Native</strong><small>Kotlin · Material UI · Lifecycle</small></div>
+                            <span>KOTLIN</span>
+                        </div>
+                        <div class="pillar">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div><strong>Cross-Platform Mobile</strong><small>Expo · React Native</small></div>
+                            <span>NATIVE</span>
+                        </div>
+                        <div class="pillar">
+                            <i class="fas fa-coffee"></i>
+                            <div><strong>Systems &amp; Logic</strong><small>Java · OOP · Networking</small></div>
+                            <span>JAVA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="sub gap">Delivery Process</h3>
+                <div class="info">
+                    <div class="step-card">
+                        <span class="step-pill">01 · Scope</span>
+                        <strong>Discovery</strong>
+                        <p>Align on business goals, target users, and functional requirements.</p>
+                        <span class="step-out"><i class="fas fa-check"></i> Clear project brief</span>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-pill">02 · Layout</span>
+                        <strong>Design</strong>
+                        <p>Map information hierarchy and interactive flows before writing code.</p>
+                        <span class="step-out"><i class="fas fa-check"></i> Approved UI mockup</span>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-pill">03 · Engineering</span>
+                        <strong>Build</strong>
+                        <p>Implement responsive, accessible front-end and clean system logic.</p>
+                        <span class="step-out"><i class="fas fa-check"></i> Cross-device build</span>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-pill">04 · QA &amp; Launch</span>
+                        <strong>Refine</strong>
+                        <p>Test edge cases, polish motion and copy, and deliver production files.</p>
+                        <span class="step-out"><i class="fas fa-check"></i> Launch-ready handoff</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="scene light" id="journey" data-word="Career">
+            <div class="sticker st-tr" data-spd="0.05" style="--rot:5deg;--d:1s" aria-hidden="true"><i class="fas fa-briefcase"></i> Since 2024</div>
+            <div class="zoom">
+                <span class="num">03 — Experience &amp; Education</span>
+                <h2>Background</h2>
+                <div class="road-story" id="roadStory">
+                    <div class="road-wrap" aria-hidden="true"><canvas id="roadBg"></canvas></div>
+                    <div class="road-row right">
+                        <div class="card road-note">
+                            <span class="rn-year">2010 · Daniel M Perez Central</span>
+                            <p>Every build started as a problem to solve—growing from school fundamentals in Davao City into real client systems and mobile apps.</p>
+                        </div>
+                    </div>
+                    <div class="road-row left">
+                        <div class="card road-note">
+                            <span class="rn-year">2018 · Davao Jones Academy</span>
+                            <p>At Davao Jones Academy, early curiosity turned into a habit of breaking ideas down and figuring out how technology works.</p>
+                        </div>
+                    </div>
+                    <div class="road-row right">
+                        <div class="card road-note">
+                            <span class="rn-year">2020 · Davao City National HS</span>
+                            <p>Senior high laid the analytical foundation for web layouts, clean code, and structured logic.</p>
+                        </div>
+                    </div>
+                    <div class="road-row left">
+                        <div class="card road-note">
+                            <span class="rn-year">2024 · OJT Intern · Living Grafix</span>
+                            <p>Collaborated in a live production workplace (Mar – Apr 2024), delivering visual assets under real client deadlines and quality checks.</p>
+                            <div class="svc-tags"><span>Team Collaboration</span><span>Production Standards</span></div>
+                        </div>
+                    </div>
+                    <div class="road-row right">
+                        <div class="card road-note">
+                            <span class="rn-year">2025 – Present · Freelance Dev</span>
+                            <p>Since January 2025 I have delivered freelance web, Android (Kotlin), Expo / React Native, and Java systems for real clients while continuing my IT studies.</p>
+                            <div class="svc-tags"><span>HTML · CSS · JS</span><span>Kotlin · Expo · Native</span><span>Java</span></div>
+                            <div class="tl-proof">
+                                <button type="button" class="ex-btn" data-type="video" data-src="media/videos/coffee.mp4" data-title="Coffee Web Design Commission"><i class="fas fa-play"></i> Coffee Site</button>
+                                <button type="button" class="ex-btn" data-type="video" data-src="media/videos/stockmaster.mp4" data-title="Stock Master — Web System"><i class="fas fa-play"></i> Stock Master</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="road-row left">
+                        <div class="card road-note">
+                            <span class="rn-year">2026+ · 3rd Yr IT · Holy Cross of Davao</span>
+                            <p>Applying software architecture, Android/mobile development, networking fundamentals, and UI/UX engineering across coursework and client systems.</p>
+                            <div class="tl-proof">
+                                <button type="button" class="ex-btn" data-type="image" data-src="media/certificates/certificate.png" data-title="Networking Basics Certificate"><i class="fas fa-award"></i> Networking Cert</button>
+                                <button type="button" class="ex-btn" data-type="image" data-src="media/certificates/tourcert.jfif" data-title="Industry Tour Certificate"><i class="fas fa-certificate"></i> Tour Cert</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="scene dark" id="tour" data-word="Tour">
+            <div class="sticker st-tr" data-spd="-0.05" style="--rot:-4deg;--d:1.2s" aria-hidden="true"><i class="fas fa-map-marker-alt"></i> Davao City</div>
+            <div class="zoom wide">
+                <span class="num">04 — Industry Visits</span>
+                <h2>Industry Tour</h2>
+                <p class="text">Field visits to software firms and municipal response centers across Davao City to observe production workflows and mission-critical systems.</p>
+                <nav class="tour-nav" aria-label="Industry tour stops">
+                    <a href="#tour-01"><span>01</span> JairoSoft</a>
+                    <a href="#tour-02"><span>02</span> ActiveSystems</a>
+                    <a href="#tour-03"><span>03</span> Central 911</a>
+                    <a href="#tour-04"><span>04</span> PSSO Davao</a>
+                </nav>
+                <div class="tour-timeline">
+                    <article class="tour-stop" id="tour-01">
+                        <div class="tour-grid">
+                            <div class="tour-copy">
+                                <div class="tour-head"><span class="meta">Software Studio · Buhangin, Davao City</span><span class="tour-badge">Visit 01 · Nov 25, 2026</span></div>
+                                <h3>JairoSoft Inc.</h3>
+                                <p class="tour-lead">Observed how cross-functional software teams take client requirements from sprint planning through production delivery.</p>
+                                <div class="tour-points">
+                                    <div><strong>Observed</strong><p>Structured task tracking, peer communication, and coordinated handoffs between designers, developers, and project leads.</p></div>
+                                    <div><strong>Takeaway</strong><p>Predictable delivery depends on clear documentation and team alignment just as much as clean code.</p></div>
+                                </div>
+                                <div class="stop-reflection">
+                                    <span class="sr-label"><i class="fas fa-pen-nib"></i> Reflection</span>
+                                    <p>Visiting JairoSoft Inc. in Buhangin gave me a realistic look at how classroom software engineering turns into dependable team execution. Before the tour, I mostly approached projects as an individual developer handling layout, logic, and fixes alone. Watching a studio floor operate changed that perspective. Every feature moves through clear sprint ownership, structured documentation, and deliberate handoffs between designers, developers, and project leads. Seeing how teams track tasks and communicate blockers made me realize that maintainable software depends just as much on workflow discipline as technical skill. It also challenged how I structure my own freelance builds and coursework. Moving forward, I want to write clearer documentation, keep UI components modular from the start, and build habits that let me collaborate smoothly on larger production teams.</p>
+                                </div>
+                            </div>
+                            <div class="tour-media">
+                                <div class="tour-gallery multi">
+                                    <article class="work" data-type="image" data-src="media/images/tour.jpg" data-title="JairoSoft — Workplace Tour">
+                                        <img src="media/images/tour.jpg" alt="JairoSoft workplace tour" loading="lazy">
+                                        <div class="work-cap"><h4>JairoSoft Studio Tour</h4><p class="note">Inside the development workplace.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                    <article class="work" data-type="image" data-src="media/images/jairosoft.jpg" data-title="JairoSoft — Team Orientation">
+                                        <img src="media/images/jairosoft.jpg" alt="JairoSoft team orientation" loading="lazy">
+                                        <div class="work-cap"><h4>Team Briefing</h4><p class="note">Workflow and project structure.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                    <article class="work" data-type="image" data-src="media/images/jairosoft2.jpg" data-title="JairoSoft — Engineering Session">
+                                        <img src="media/images/jairosoft2.jpg" alt="JairoSoft engineering session" loading="lazy">
+                                        <div class="work-cap"><h4>Development Floor</h4><p class="note">Day-to-day engineering collaboration.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tour-stop" id="tour-02">
+                        <div class="tour-grid">
+                            <div class="tour-copy">
+                                <div class="tour-head"><span class="meta">Software Company · Laurel Ave, Poblacion District</span><span class="tour-badge">Visit 02 · Nov 25, 2026</span></div>
+                                <h3>ActiveSystems Software Inc.</h3>
+                                <p class="tour-lead">Explored how an established enterprise software provider adapts architectures and engineering practices to evolving client needs.</p>
+                                <div class="tour-points">
+                                    <div><strong>Observed</strong><p>Client-driven software lifecycles and the standards practitioners look for in early-career engineers.</p></div>
+                                    <div><strong>Takeaway</strong><p>Strong fundamentals and continuous learning outlast any single tool or framework.</p></div>
+                                </div>
+                                <div class="stop-reflection">
+                                    <span class="sr-label"><i class="fas fa-pen-nib"></i> Reflection</span>
+                                    <p>Our visit to ActiveSystems Software Inc. along Laurel Avenue deepened my appreciation for long-term software craftsmanship. Unlike short-term academic exercises that end once a grade is submitted, enterprise systems must stay reliable as client requirements shift over years. Hearing practitioners explain what they expect from junior developers reinforced why strong fundamentals matter far more than chasing every new framework. Clean object-oriented structure, thoughtful database thinking, and disciplined debugging are what help a developer adapt across web, mobile, and desktop environments. The session also reminded me that communication with non-technical clients is part of real engineering work. Understanding what a business actually needs before writing code prevents wasted effort and produces software people trust daily.</p>
+                                </div>
+                            </div>
+                            <div class="tour-media">
+                                <div class="tour-gallery single">
+                                    <article class="work" data-type="image" data-src="media/images/activesystem.jpg" data-title="ActiveSystems Software Inc.">
+                                        <img src="media/images/activesystem.jpg" alt="ActiveSystems Software Inc. visit" loading="lazy">
+                                        <div class="work-cap"><h4>ActiveSystems Software Inc.</h4><p class="note">Engineering standards and career readiness.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tour-stop" id="tour-03">
+                        <div class="tour-grid">
+                            <div class="tour-copy">
+                                <div class="tour-head"><span class="meta">Emergency Response · New Matina, Davao City</span><span class="tour-badge">Visit 03 · Nov 25, 2026</span></div>
+                                <h3>Davao City Central 911 / CDRRMO</h3>
+                                <p class="tour-lead">Examined real-time dispatch operations where call intake, verification, and unit routing leave zero room for UI friction.</p>
+                                <div class="tour-points">
+                                    <div><strong>Observed</strong><p>High-availability communication dashboards designed for rapid operator comprehension under time pressure.</p></div>
+                                    <div><strong>Takeaway</strong><p>In critical systems, visual clarity and fault-tolerant reliability directly impact human safety.</p></div>
+                                </div>
+                                <div class="stop-reflection">
+                                    <span class="sr-label"><i class="fas fa-pen-nib"></i> Reflection</span>
+                                    <p>Stepping inside Davao City Central 911 and the City Disaster Risk Reduction and Management Office in New Matina completely reframed how I view user interface design and system reliability. In an emergency dispatch center, software is not decorative—every second spent searching for a button or waiting on a slow screen carries real human consequences. Seeing operators monitor live incidents, verify locations, and coordinate responders showed me why visual hierarchy, clear typography, and predictable status indicators are essential engineering tools. It also highlighted the value of networking stability and fault-tolerant systems when multiple units rely on real-time updates at once. This visit left a lasting standard for my own work: design interfaces that stay calm under pressure and never make users guess.</p>
+                                </div>
+                            </div>
+                            <div class="tour-media">
+                                <div class="tour-gallery single">
+                                    <article class="work" data-type="image" data-src="media/images/911.jpg" data-title="Davao City Central 911 Emergency Response Center">
+                                        <img src="media/images/911.jpg" alt="Davao City Central 911 Emergency Response Center" loading="lazy">
+                                        <div class="work-cap"><h4>Davao City Central 911</h4><p class="note">Mission-critical dispatch technology.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tour-stop" id="tour-04">
+                        <div class="tour-grid">
+                            <div class="tour-copy">
+                                <div class="tour-head"><span class="meta">Public Safety · Daang Patnubay, Matina</span><span class="tour-badge">Visit 04 · Nov 25, 2026</span></div>
+                                <h3>Public Safety and Security Office</h3>
+                                <p class="tour-lead">Reviewed how city-wide monitoring and incident reporting pipelines coordinate public safety operations across Davao.</p>
+                                <div class="tour-points">
+                                    <div><strong>Observed</strong><p>Structured record-keeping and inter-agency reporting systems built for consistent daily awareness.</p></div>
+                                    <div><strong>Takeaway</strong><p>Data accuracy and straightforward workflows prevent operational bottlenecks at civic scale.</p></div>
+                                </div>
+                                <div class="stop-reflection">
+                                    <span class="sr-label"><i class="fas fa-pen-nib"></i> Reflection</span>
+                                    <p>Observing the Public Safety and Security Office in Matina showed me how technology supports large-scale civic coordination behind the scenes. Managing city-wide monitoring and incident records requires strict data consistency, role clarity, and workflows that remain simple enough for everyday operational teams across different agencies. While watching how information flows from field observation to structured reporting, I realized that many real-world bottlenecks come from disorganized inputs rather than missing features. Designing clear forms, validating records properly, and keeping dashboards focused on actionable summaries make public systems far more dependable. For me as an IT student and developer, the visit reinforced that good architecture quietly serves people: when data is accurate and workflows stay frictionless, teams can focus fully on keeping communities safe.</p>
+                                </div>
+                            </div>
+                            <div class="tour-media">
+                                <div class="tour-gallery single">
+                                    <article class="work" data-type="image" data-src="media/images/pssodvo.jpg" data-title="Public Safety and Security Office">
+                                        <img src="media/images/pssodvo.jpg" alt="Public Safety and Security Office Davao" loading="lazy">
+                                        <div class="work-cap"><h4>Public Safety &amp; Security Office</h4><p class="note">Civic coordination and reliable reporting.</p></div>
+                                        <i class="fas fa-search-plus"></i>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="scene light" id="certificates" data-word="Awards">
+            <div class="sticker st-tr" data-spd="0.05" style="--rot:4deg;--d:.4s" aria-hidden="true"><i class="fas fa-award"></i> Verified</div>
+            <div class="zoom wide">
+                <span class="num">05 — Certifications</span>
+                <h2>Certifications</h2>
+                <p class="text">Verified credentials in networking fundamentals and industry exposure.</p>
+                <div class="grid-2">
+                    <article class="work big" data-type="image" data-src="media/certificates/certificate.png" data-title="Networking Basics Certificate">
+                        <img src="media/certificates/certificate.png" alt="Networking Basics Certificate">
+                        <h4>Networking Basics</h4><p class="note">Core networking principles for web deployment and troubleshooting.</p><i class="fas fa-search-plus"></i>
+                    </article>
+                    <article class="work big" data-type="image" data-src="media/certificates/tourcert.jfif" data-title="Industry Tour Certificate">
+                        <img src="media/certificates/tourcert.jfif" alt="Industry Tour Certificate" loading="lazy">
+                        <h4>Industry Tour</h4><p class="note">Completion certificate across four Davao City tech and safety organizations.</p><i class="fas fa-search-plus"></i>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="scene dark" id="contact" data-word="Hello">
+            <div class="sticker st-tr" data-spd="-0.05" style="--rot:5deg;--d:.9s" aria-hidden="true"><i class="fas fa-paper-plane"></i> Available</div>
+            <div class="zoom">
+                <span class="num">06 — Contact</span>
+                <h2>Let’s Build Together</h2>
+                <div class="focus" style="--len:135vh"><div class="focus-sticky"><div class="focus-card">
+                <p class="text">Got a website, Android / Expo mobile app, or Java system in mind? Tell me about it and let’s build it together.</p>
+                </div></div></div>
+                <div class="contact-wrap">
+                    <div class="contact-info">
+                        <p class="text">Share your scope, target platform, and timeline—I respond with a structured architecture plan and build estimate.</p>
+                        <div class="contact-meta">
+                            <div><span>Location</span><strong>Davao City, Philippines</strong></div>
+                            <div><span>Focus</span><strong>Web · Android (Kotlin) · Expo / Native · Java</strong></div>
+                            <div class="email-row">
+                                <div><span>Email</span><a href="mailto:jarnelalngog9@gmail.com"><strong>jarnelalngog9@gmail.com</strong></a></div>
+                                <button type="button" class="copy-email" data-copy="jarnelalngog9@gmail.com" aria-label="Copy email address"><i class="far fa-copy"></i> Copy</button>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="form" id="contactForm" action="https://formspree.io/f/xldnooer" method="POST">
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                        <label>Name<input type="text" name="name" required></label>
+                        <label>Email<input type="email" name="email" required></label>
+                        <label>Project details<textarea name="message" rows="4" required></textarea></label>
+                        <button type="submit" class="btn primary"><i class="fas fa-paper-plane"></i> Send message</button>
+                        <p class="form-status" id="formStatus" role="status"></p>
+                    </form>
+                </div>
+                <div class="foot">
+                    <span>© 2026 Jarnel Jay Alngog · Davao City</span>
+                    <a href="#home" class="back-top"><i class="fas fa-arrow-up"></i> Back to top</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="modal">
+        <div class="box">
+            <div class="box-head"><h3 id="modalTitle"></h3><button id="modalClose" aria-label="Close"><i class="fas fa-times"></i></button></div>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
